@@ -15,7 +15,6 @@ const nextConfig: NextConfig = {
   // Enable static optimization
   reactStrictMode: true,
   // Optimize for production
-  swcMinify: true,
 };
 
 export default nextConfig;

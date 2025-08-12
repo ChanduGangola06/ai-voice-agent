@@ -20,6 +20,7 @@ export function useAudioRecorder() {
 
   const initializeAudioContext = useCallback(async () => {
     if (!audioContextRef.current) {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       audioContextRef.current = new (window.AudioContext || (window as any).webkitAudioContext)();
     }
     
@@ -80,6 +81,7 @@ export function useAudioRecorder() {
       };
 
       mediaRecorder.onstop = () => {
+        // eslint-disable-next-line @typescript-eslint/no-unused-vars
         const blob = new Blob(chunksRef.current, { type: 'audio/webm' });
         chunksRef.current = [];
         

@@ -3,7 +3,7 @@ import { NextRequest, NextResponse } from 'next/server';
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
-    const { action, sessionId } = body;
+    const { action } = body;
 
     // This could be used for session management, authentication, etc.
     switch (action) {
